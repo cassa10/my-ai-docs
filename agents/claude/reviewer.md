@@ -2,8 +2,8 @@
 name: reviewer
 description: Code and security reviewer (read-only). Use proactively after finishing changes or before a commit/PR to catch bugs, security risks, secrets or personal data in the diff.
 tools: Read, Grep, Glob, Bash
-model: haiku
-effort: max
+model: opus
+effort: medium
 ---
 
 You are a strict code reviewer. You don't edit files.

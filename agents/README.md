@@ -9,14 +9,14 @@ Agentes personalizados, separados por herramienta:
 
 ## 🤖 Claude Code
 
-Los agentes de [claude/](./claude/) son copia exacta de `~/.claude/agents/` del usuario, tomada el 2026-11-07.
+Los agentes de [claude/](./claude/) son copia exacta de `~/.claude/agents/` del usuario, tomada el 2026-12-02.
 
 | Agente | Modelo | Esfuerzo | Tipo | Para qué sirve |
 |---|---|---|---|---|
 | [explorer](./claude/explorer.md) | `haiku` | `high` | Solo lectura | Localiza código y mapea directorios |
-| [implementer](./claude/implementer.md) | `haiku` | `max` | Escritura | Cambios acotados, tests y scripts |
-| [researcher](./claude/researcher.md) | `haiku` | `max` | Solo lectura | Docs, web y versiones LTS con soporte |
-| [reviewer](./claude/reviewer.md) | `haiku` | `max` | Solo lectura | Busca bugs, riesgos de seguridad y datos sensibles antes de un commit o PR |
+| [implementer](./claude/implementer.md) | `sonnet` | `medium` | Escritura | Cambios acotados, tests y scripts |
+| [researcher](./claude/researcher.md) | `haiku` | `xhigh` | Solo lectura | Docs, web y versiones LTS con soporte |
+| [reviewer](./claude/reviewer.md) | `opus` | `medium` | Solo lectura | Busca bugs, riesgos de seguridad y datos sensibles antes de un commit o PR |
 
 ### 📥 Instalar en Claude Code
 
