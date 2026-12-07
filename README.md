@@ -63,6 +63,7 @@ Configuraciones para extender las capacidades de los agentes con herramientas ex
 - ☁️ **[Google Workspace](mcps/google-workspace.md)** · 📓 **[Notion](mcps/notion.md)** · 📄 **[Claude Docs](mcps/claude-docs.md)** · 🎵 **[Spotify](mcps/spotify.md)**: conectores de claude.ai.
 - 🔑 Con autenticación en `/mcp`: **[Slack](mcps/slack.md)**, **[Linear](mcps/linear.md)**, **[Atlassian](mcps/atlassian.md)**, **[GitHub](mcps/github.md)**, **[Asana](mcps/asana.md)**, **[PagerDuty](mcps/pagerduty.md)** y **[Datadog](mcps/datadog.md)**.
 - 🎭 **[Playwright](mcps/playwright.md)**: control de navegador local.
+- 🎨 **[Excalidraw](mcps/excalidraw.md)**: diagramas y wireframes editables desde Claude.
 
 → Índice completo: [`mcps/README.md`](mcps/README.md) · Plantilla: [`mcps/mcp-template.md`](mcps/mcp-template.md)
 
@@ -140,6 +141,6 @@ Uso personal. Adaptá y modificá según tus necesidades.
 
 <div align="center">
 
-**Última actualización:** 2026-11-21
+**Última actualización:** 2026-12-07
 
 </div>
