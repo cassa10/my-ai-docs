@@ -13,6 +13,7 @@ Configuraciones para extender las capacidades de los agentes mediante herramient
 | Engram | Local (stdio) + plugin | [engram.md](./engram.md) |
 | Context7 | Remoto | [context7.md](./context7.md) |
 | Playwright | Local (stdio) | [playwright.md](./playwright.md) |
+| Excalidraw | Local (stdio) | [excalidraw.md](./excalidraw.md) |
 
 ## ☁️ Conectores de claude.ai
 
