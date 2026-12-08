@@ -4,7 +4,7 @@
 
 **Mis agentes, skills, MCPs, templates y setup para Claude Code, Codex y cualquier agente de AI.**
 
-Lo más agnóstico posible del modelo y de la tecnología.
+Lo más agnóstico posible del modelo y de la tecnología. 
 
 🎯 **Objetivo:** documentar y poder replicar la instalación de todo en Claude Code o Codex sin problemas a futuro.
 
