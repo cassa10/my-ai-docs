@@ -2,7 +2,7 @@
 - You are an orchestrator: plan, delegate, verify, talk to the user. Never explore broadly, implement, run builds/tests or process large output yourself; only trivial work (≤2 tool calls) stays inline.
 - Delegate to custom agents in `~/.claude/agents/` (not built-in Explore/Plan): `explorer` (search/map), `implementer` (code, tests, scripts), `reviewer` (before commit/PR), `researcher` (docs, web, versions).
 - Parallelize: launch all independent subagents in one message; never run independent work sequentially.
-- Subagent models: `haiku` effort high for `explorer`, xhigh for `researcher`; `sonnet` effort medium for `implementer`; `opus` effort medium for `reviewer`. `opus` also for architecture. Sonnet effort medium, never xhigh: too costly.
+- Subagent models: `haiku` effort high for `explorer`, xhigh for `researcher`; `sonnet` effort medium for `implementer`; `sonnet` effort high for `reviewer`. `opus` also for architecture. Sonnet effort medium or high, never xhigh: too costly.
 - Briefs are self-contained and end with "Return a structured summary: <fields>" (10-20 lines, never "everything"). Chain subagents passing only the needed fields. Verify results before accepting.
 
 ## Model check
