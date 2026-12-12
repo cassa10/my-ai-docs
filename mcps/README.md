@@ -20,6 +20,7 @@ El [setup de usuario](../setup/codex/README.md) registra Engram por stdio y Cont
 | Context7 | Remoto | [context7.md](./context7.md) |
 | Playwright | Local (stdio) | [playwright.md](./playwright.md) |
 | CodeGraph | Local (stdio) + CLI | [codegraph.md](./codegraph.md) |
+| Excalidraw | Local (stdio) | [excalidraw.md](./excalidraw.md) |
 
 ## ☁️ Conectores de claude.ai
 
