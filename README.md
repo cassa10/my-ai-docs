@@ -4,13 +4,28 @@
 
 **Mis agentes, skills, MCPs, templates y setup para Claude Code, Codex y cualquier agente de AI.**
 
-Lo más agnóstico posible del modelo y de la tecnología. 
+Lo más agnóstico posible del modelo y de la tecnología.
 
 🎯 **Objetivo:** documentar y poder replicar la instalación de todo en Claude Code o Codex sin problemas a futuro.
 
 </div>
 
 ---
+
+## Configurar otra PC
+
+**[Instalar Claude Code](setup/claude/README.md)** · **[Instalar Codex/ChatGPT](setup/codex/README.md)** · [Comparar los dos setups](setup/README.md)
+
+Podés usar cualquiera por separado. Cada guía distingue las preferencias de usuario, las conexiones de cuenta y los MCP del proyecto.
+
+Desde la raíz del clon, usá Git Bash en Windows o Bash en macOS y Linux.
+
+```bash
+bash install.sh codex     # o bash install.sh claude
+bash doctor.sh codex      # o bash doctor.sh claude
+```
+
+El instalador prepara los archivos de usuario. Seguí la guía elegida para autenticarte, instalar plugins y registrar MCP.
 
 ## 🗺️ Qué hay acá
 
@@ -63,11 +78,14 @@ Configuraciones para extender las capacidades de los agentes con herramientas ex
 - ☁️ **[Google Workspace](mcps/google-workspace.md)** · 📓 **[Notion](mcps/notion.md)** · 📄 **[Claude Docs](mcps/claude-docs.md)** · 🎵 **[Spotify](mcps/spotify.md)**: conectores de claude.ai.
 - 🔑 Con autenticación en `/mcp`: **[Slack](mcps/slack.md)**, **[Linear](mcps/linear.md)**, **[Atlassian](mcps/atlassian.md)**, **[GitHub](mcps/github.md)**, **[Asana](mcps/asana.md)**, **[PagerDuty](mcps/pagerduty.md)** y **[Datadog](mcps/datadog.md)**.
 - 🎭 **[Playwright](mcps/playwright.md)**: control de navegador local.
+- 🌳 **[CodeGraph](mcps/codegraph.md)**: índice local de la estructura del código, pensado para repos personales.
 - 🎨 **[Excalidraw](mcps/excalidraw.md)**: diagramas y wireframes editables desde Claude.
 
 → Índice completo: [`mcps/README.md`](mcps/README.md) · Plantilla: [`mcps/mcp-template.md`](mcps/mcp-template.md)
 
 ## 🧩 Skills
+
+Para Codex, consultá la [instalación de usuario](setup/codex/README.md). Incluye ocho plugins nativos, los equivalentes de Engineering y Frontend Design y la verificación de Engram y Context7.
 
 Paquetes de instrucciones que los agentes cargan bajo demanda:
 
@@ -101,13 +119,13 @@ Aplicaciones que coordinan agentes CLI desde una interfaz:
 
 Instrucciones base que cualquier agente debería cargar por defecto:
 
-- 🧰 **[`setup/claude/`](setup/claude/)**: configuración de Claude Code (reglas globales, settings, status line y plugins).
-- 🧭 **[`setup/codex/`](setup/codex/README.md)**: cómo replicar la configuración en Codex, con la plantilla por defecto [`global-agent-instructions.md`](setup/global-agent-instructions.md).
+- 🧰 **[`setup/claude/`](setup/claude/README.md)**: configuración de Claude Code (reglas globales, settings, status line y plugins).
+- 🧭 **[`setup/codex/`](setup/codex/README.md)**: cómo replicar la configuración en Codex, con la plantilla por defecto [`AGENTS.template.md`](setup/codex/AGENTS.template.md).
 - 🔗 **[`CLAUDE.md`](CLAUDE.md)** importa **[`AGENTS.md`](AGENTS.md)**, así Claude Code usa las mismas reglas del repo.
 
 → Cómo instalarlo en cada agente: [`setup/README.md`](setup/README.md)
 
-## 🚀 Inicio rápido
+## 🚀 Crear una ficha nueva
 
 ```bash
 # 🤖 Nuevo agente
@@ -141,6 +159,6 @@ Uso personal. Adaptá y modificá según tus necesidades.
 
 <div align="center">
 
-**Última actualización:** 2026-12-07
+**Última actualización:** 2026-12-12
 
 </div>

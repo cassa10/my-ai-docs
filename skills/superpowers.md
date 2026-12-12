@@ -3,10 +3,12 @@
 ## 📋 Información General
 
 - **Nombre:** Superpowers (plugin `superpowers@synced`)
-- **Versión:** 6.4.2
+- **Versión:** 7.0.2
 - **Origen:** sincronizado desde claude.ai. No está en un marketplace de GitHub, así que el repositorio de origen no está verificado en esta guía.
 - **Tipo:** plugin de usuario
-- **Última revisión:** 2026-11-07
+- **Última revisión:** 2026-12-12
+
+Para Codex consultá [los plugins nativos](../setup/codex/plugins.md) y las [exclusiones de delegación](../setup/codex/skills.md).
 
 ## 🎯 Propósito
 

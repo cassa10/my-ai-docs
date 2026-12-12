@@ -8,16 +8,20 @@ Los plugins que traen varios skills se documentan en un solo archivo, con una ta
 
 - **[skill-template.md](./skill-template.md)**: estructura base para documentar un skill suelto, incluyendo su `SKILL.md`, instalación y ejemplos.
 
-## 🧩 Skills Instalados
+## Codex
+
+La [guía de plugins nativos](../setup/codex/plugins.md) lista las versiones de Codex y sus comandos. Engineering Suite cubre revisión, arquitectura, documentación y pruebas. Build Web Apps cubre diseño e implementación de interfaces. Consultá las [exclusiones de skills duplicados y de delegación](../setup/codex/skills.md).
+
+## 🧩 Referencias de Claude Code y herramientas por proyecto
 
 | Paquete | Origen | Versión | Skills | Documentación |
 |---|---|---|---|---|
 | Caveman | GitHub: JuliusBrussee/caveman | 4.0.1 | 22 | [caveman.md](./caveman.md) |
 | Ponytail | GitHub: DietrichGebert/ponytail | 5.3.2 | 6 | [ponytail.md](./ponytail.md) |
 | Engram (memoria) | GitHub: Gentleman-Programming/engram | 0.1.22 | 1 (`engram-memory`) | [engram.md](../mcps/engram.md) |
-| Superpowers | Sincronizado desde claude.ai | 6.4.2 | 15 | [superpowers.md](./superpowers.md) |
+| Superpowers | Sincronizado desde claude.ai | 7.0.2 | 15 | [superpowers.md](./superpowers.md) |
 | Engineering | Sincronizado desde claude.ai | 1.2.0 | 10 | [engineering.md](./engineering.md) |
-| Graphify | PyPI `graphifyy` (GitHub: Graphify-Labs/graphify) | 0.9.103 | 1 (`/graphify`) + CLI | [graphify.md](./graphify.md) |
+| Graphify | PyPI `graphifyy` (GitHub: Graphify-Labs/graphify) | 0.9.104 | 1 (`/graphify`) + CLI · **por repo (no global)** | [graphify.md](./graphify.md) |
 | i-have-adhd | GitHub: ayghri/i-have-adhd | 0.4.1 | 1 (`/i-have-adhd`) | [i-have-adhd.md](./i-have-adhd.md) |
 | Modern Web Guidance | GitHub: GoogleChrome/modern-web-guidance | 1.0.1 | 1 (`modern-web-guidance`) + CLI | [modern-web-guidance.md](./modern-web-guidance.md) |
 | Frontend Design | GitHub: anthropics/claude-plugins-official | 1.1.1 | 1 (`frontend-design`) | [frontend-design.md](./frontend-design.md) |

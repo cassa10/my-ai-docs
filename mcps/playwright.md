@@ -13,7 +13,11 @@
 
 Controlar un navegador desde el agente: abrir páginas, leer su contenido, llenar formularios y tomar capturas. Sirve para probar aplicaciones web y revisar páginas reales.
 
-## 🔧 Configuración
+## Codex por proyecto
+
+Usá la [guía de Docker](../setup/codex/mcps.md) y el [ejemplo fullstack](../setup/codex/examples/fullstack/config.toml) con imagen fijada y Chromium aislado. En un backend sin web dejalo inactivo. Se comprobó la navegación local el 2026-12-12.
+
+## 🔧 Configuración de Claude Code
 
 Config del plugin (`.mcp.json`):
 

@@ -5,7 +5,7 @@ Agentes personalizados, separados por herramienta:
 | Carpeta | Para | Contenido |
 |---|---|---|
 | [claude/](./claude/) | Claude Code | 4 agentes y la plantilla |
-| [codex/](./codex/README.md) | Codex | Todavía vacía |
+| [codex/](./codex/README.md) | Codex | Ejecución directa, sin subagentes |
 
 ## 🤖 Claude Code
 
