@@ -1,7 +1,5 @@
-# Agentes para Codex
+# Codex
 
-Todavía no hay agentes para Codex en este repo.
+Este perfil usa ejecución directa. [La configuración de usuario](../../setup/codex/config.template.toml) desactiva los subagentes. Los cuatro agentes de [Claude Code](../README.md) quedan en su propia instalación.
 
-Los agentes de [agents/claude/](../claude/) usan el formato de Claude Code: frontmatter con `tools`, `model` y `effort`. Codex no los carga tal cual. Cuando se definan agentes para Codex, van en esta carpeta.
-
-Para replicar la configuración de Codex, ver [setup/codex/README.md](../../setup/codex/README.md).
+Consultá el [setup de Codex](../../setup/codex/README.md) para replicarlo.

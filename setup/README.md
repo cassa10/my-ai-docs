@@ -1,64 +1,29 @@
-# Setup de Agentes
+# Configurar otra PC
 
-**Objetivo:** documentar y poder replicar la instalación de todo en Claude Code o Codex sin problemas a futuro.
+Elegí una guía y seguí sus pasos desde la raíz de este clon. No hay dependencias entre los dos setups.
 
-## 📂 Archivos
+En Windows abrí **Git Bash** desde [Git for Windows](https://gitforwindows.org/). En macOS y Linux usá Bash. Los mismos scripts sirven para los dos perfiles.
 
-| Ruta | Qué es |
-|---|---|
-| [claude/CLAUDE.md](claude/CLAUDE.md) | Instrucciones globales de Claude Code. Copia exacta del archivo real del usuario. Antes de commitear, verificar desde la raíz del repo que no haya diferencias: `git diff --no-index ~/.claude/CLAUDE.md setup/claude/CLAUDE.md`. |
-| [claude/settings.template.json](claude/settings.template.json) | Configuración de Claude Code: permisos, plugins, marketplaces y modelo. La ruta de la status line va como placeholder. |
-| [claude/statusline.ps1](claude/statusline.ps1) | Script de la status line. |
-| [claude/plugins.md](claude/plugins.md) | Marketplaces y plugins, con los comandos para instalarlos. |
-| [agents/claude/](../agents/claude/) | Los cuatro agentes personalizados de Claude Code. |
-| [global-agent-instructions.md](global-agent-instructions.md) | Plantilla por defecto para el `AGENTS.md` global de Codex. |
-| [codex/README.md](codex/README.md) | Cómo replicar la configuración en Codex. |
+```bash
+bash install.sh codex --dry-run   # vista previa, sin escrituras
+bash install.sh codex             # o usá claude como perfil
+bash doctor.sh codex              # o usá claude como perfil
+```
 
-## 🧩 Qué lee cada agente
+[`install.sh`](../install.sh) crea los archivos de usuario que falten y conserva los existentes. Devuelve 1 cuando detecta archivos distintos que requieren revisión. [`doctor.sh`](../doctor.sh) devuelve 1 cuando encuentra un requisito pendiente. Ambos aceptan `--help`. Abrí la guía del perfil para completar plugins, autenticación y MCP.
 
-| Agente | Archivo global (todas las sesiones) | Windows | macOS / Linux |
-|---|---|---|---|
-| Claude Code | `CLAUDE.md` | `%USERPROFILE%\.claude\CLAUDE.md` | `~/.claude/CLAUDE.md` |
-| Codex | `AGENTS.md` | `%USERPROFILE%\.codex\AGENTS.md` (o `%CODEX_HOME%\AGENTS.md`) | `~/.codex/AGENTS.md` (o `$CODEX_HOME/AGENTS.md`) |
+| | [Claude Code](claude/README.md) | [Codex/ChatGPT](codex/README.md) |
+|---|---|---|
+| Usuario | `~/.claude/` | `~/.codex/` o `CODEX_HOME` |
+| Reglas | [AGENTS.md](claude/AGENTS.md) importado por CLAUDE.md | [Plantilla](codex/AGENTS.template.md) instalada como AGENTS.md |
+| Ajustes | [settings.json](claude/settings.template.json) | [config.toml](codex/config.template.toml) |
+| Ejecución | [Cuatro agentes](../agents/README.md) | Directa, sin subagentes |
+| Plugins | [Catálogos de Claude](claude/plugins.md) | [Catálogos de Codex](codex/plugins.md) y [exclusiones](codex/skills.md) |
+| MCP de usuario | [Engram y Context7](claude/mcps.md) | [Engram y Context7](codex/mcps.md) |
+| MCP de proyecto | `.mcp.json` | `.codex/config.toml` |
+| Pruebas temporales | Docker | Docker |
+| Versiones | LTS o con soporte | LTS o con soporte |
 
-Dentro del repo, [CLAUDE.md](../CLAUDE.md) de la raíz contiene solo `@AGENTS.md`. Sirve para que Claude Code use las reglas de este repo. No es el mismo archivo que [claude/CLAUDE.md](claude/CLAUDE.md), que es la configuración global.
+En Windows, `~` corresponde a `$HOME` en PowerShell. En cada repo las reglas compartidas viven en [AGENTS.md](../AGENTS.md) y [CLAUDE.md](../CLAUDE.md) solo contiene `@AGENTS.md`. Las preferencias personales se instalan fuera del clon.
 
-## 🔁 Replicar Claude Code en otra máquina
-
-1. Instalar Claude Code e iniciar sesión.
-2. Si ya existen, hacer copia de respaldo de `~/.claude/CLAUDE.md` y `~/.claude/settings.json`.
-3. Copiar las reglas globales (Git Bash):
-
-   ```bash
-   cp setup/claude/CLAUDE.md ~/.claude/CLAUDE.md
-   ```
-
-4. Copiar los agentes:
-
-   ```bash
-   mkdir -p ~/.claude/agents
-   cp agents/claude/explorer.md agents/claude/implementer.md agents/claude/researcher.md agents/claude/reviewer.md ~/.claude/agents/
-   ```
-
-5. Configuración. Revisar [claude/settings.template.json](claude/settings.template.json) y combinarla con `~/.claude/settings.json`. Antes, reemplazar `<RUTA_HOME>` por tu carpeta de usuario con barras `/`, por ejemplo `C:/Users/tu-usuario`. Después copiar la status line:
-
-   ```bash
-   cp setup/claude/statusline.ps1 ~/.claude/statusline.ps1
-   ```
-
-6. Plugins y marketplaces: seguir [claude/plugins.md](claude/plugins.md).
-7. Conectores de claude.ai y skills sincronizados: se configuran desde tu cuenta de claude.ai, no desde el repo.
-8. Reiniciar Claude Code y verificar: `claude plugin list`, `/memory` para ver qué `CLAUDE.md` se cargó, y `/agents` para ver los agentes.
-
-## ❌ Qué no se replica, y por qué
-
-- `~/.claude/.credentials.json`: credenciales. Nunca copiar.
-- `history.jsonl`, `projects/`, `sessions/`, `session-env/`, `file-history/`, `backups/`, `plans/`, `tasks/`, `teams/`, `spares/`: historial y datos de uso. Pueden tener información personal o rutas de tu máquina.
-- `plugins/`: caché local con rutas de tu máquina. Se reinstala con [claude/plugins.md](claude/plugins.md).
-- `mcp-needs-auth-cache.json` y los archivos `.last-*`: estado temporal.
-- `skills/synced/`: lo sincroniza claude.ai.
-
-## 🔗 Relacionados
-
-- [AGENTS.md](../AGENTS.md): reglas de este repo (revisar los README de cada carpeta al hacer cambios).
-- [codex/README.md](codex/README.md): replicación en Codex.
+**Al migrar** guardá respaldos privados. Reinstalá plugins, iniciá sesión y autorizá conexiones nuevamente. No subas credenciales, historial, cachés, perfiles del navegador, bases de memoria, índices ni el directorio de usuario completo.

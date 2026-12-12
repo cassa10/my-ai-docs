@@ -1,2 +1,4 @@
-# Keep the global CLAUDE.md copy byte-identical to ~/.claude/CLAUDE.md (LF), even with core.autocrlf=true
+# Reglas e import de Claude en LF
 setup/claude/CLAUDE.md text eol=lf
+setup/claude/AGENTS.md text eol=lf
+*.sh text eol=lf

@@ -1,0 +1,88 @@
+# Reglas de usuario. Los MCP se registran aparte con codex mcp add.
+[agents]
+enabled = false
+
+# Se conserva Ponytail del autor y TDD de Superpowers.
+[[skills.config]]
+name = "engineering-suite:ponytail"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:ponytail-audit"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:ponytail-debt"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:ponytail-gain"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:ponytail-help"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:ponytail-review"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:test-driven-development"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:code-review"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:doubt-driven-development"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:implement-spec"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:improve-codebase-architecture"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:grilling"
+enabled = false
+
+[[skills.config]]
+name = "engineering-suite:wayfinder"
+enabled = false
+
+[[skills.config]]
+name = "superpowers:dispatching-parallel-agents"
+enabled = false
+
+[[skills.config]]
+name = "superpowers:subagent-driven-development"
+enabled = false
+
+[[skills.config]]
+name = "superpowers:requesting-code-review"
+enabled = false
+
+[[skills.config]]
+name = "superpowers:diagnosing-superpowers"
+enabled = false
+
+[[skills.config]]
+name = "superpowers:writing-skills"
+enabled = false
+
+[[skills.config]]
+name = "caveman:cavecrew"
+enabled = false
+
+[[skills.config]]
+name = "ponytail:ponytail-task-to-pr"
+enabled = false
+
+[[skills.config]]
+name = "orchestration"
+enabled = false
