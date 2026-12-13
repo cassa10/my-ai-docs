@@ -87,6 +87,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ## Security
 - Git: never `push --force`/`--force-with-lease`, `reset --hard`, `clean -f`, discarding `checkout --`/`restore`, deleting remote branches/tags, or rewriting published history; ask the user to run it.
+- When a change is finished: commit, push and open a PR, always. Nothing may stay only local or only in a worktree (it gets lost).
 - Never commit secrets (keys, tokens, passwords, private keys, real `.env`, connection strings) or personal data. Review `git diff --staged`; add files explicitly (no `git add .`/`-A`); `.gitignore` covers `.env*` (except `.env.example`) and keys. If one leaked: tell the user and recommend rotating it.
 - Secrets only in env vars; never in logs, output, URLs or third-party services.
 - Recursive delete (`rm -rf`, `Remove-Item -Recurse -Force`, `rmdir /s`) of `/`, a drive, home or a repo root: confirm twice, in separate messages, with the exact path.
