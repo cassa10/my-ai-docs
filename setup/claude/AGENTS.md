@@ -86,6 +86,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 - After integrating a new skill, agent, plugin or MCP, ask the user whether to add it to the GitHub repo `cassa10/my-ai-docs` (local: `~/github/my-ai-docs`).
 
 ## Security
+- Para tareas de GitHub, usá primero GitHub CLI (`gh`), incluido `gh api` cuando no haya un subcomando específico. Si `gh` reporta un token inválido o vencido, pedime primero que lo regenere o renueve la autenticación. Cuando te avise que está listo, volvé a probar con `gh`. Si `gh` sigue bloqueado o no puedo renovar la credencial, explicá el bloqueo, proponé la alternativa suficiente de menor costo y esperá mi conformidad antes de usar Chrome, un conector u otra herramienta para GitHub.
 - Git: never `push --force`/`--force-with-lease`, `reset --hard`, `clean -f`, discarding `checkout --`/`restore`, deleting remote branches/tags, or rewriting published history; ask the user to run it.
 - When a change is finished: commit, push and open a PR, always. Nothing may stay only local or only in a worktree (it gets lost).
 - Never commit secrets (keys, tokens, passwords, private keys, real `.env`, connection strings) or personal data. Review `git diff --staged`; add files explicitly (no `git add .`/`-A`); `.gitignore` covers `.env*` (except `.env.example`) and keys. If one leaked: tell the user and recommend rotating it.
